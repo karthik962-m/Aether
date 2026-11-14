@@ -1,0 +1,782 @@
+[
+  {
+    "id": "W4406139250",
+    "title": "Knowledge Graph Retrieval-Augmented Generation for LLM-based Recommendation",
+    "authors": [
+      "Shijie Wang",
+      "Wenqi Fan",
+      "Yue Feng",
+      "Lin, Shanru",
+      "Xinyu Ma",
+      "Shuaiqiang Wang",
+      "Dawei Yin"
+    ],
+    "publication_year": 2025,
+    "abstract": "Recommender systems have become increasingly vital in our daily lives, helping to alleviate the problem of information overload across various user-oriented online services. The emergence of Large Language Models (LLMs) has yielded remarkable achievements, demonstrating their potential for the development of next-generation recommender systems. Despite these advancements, LLM-based recommender systems face inherent limitations stemming from their LLM backbones, particularly issues of hallucinations and the lack of up-to-date and domain-specific knowledge. Recently, Retrieval-Augmented Generation (RAG) has garnered significant attention for addressing these limitations by leveraging external knowledge sources to enhance the understanding and generation of LLMs. However, vanilla RAG methods often introduce noise and neglect structural relationships in knowledge, limiting their effectiveness in LLM-based recommendations. To address these limitations, we propose to retrieve high-quality and up-to-date structure information from the knowledge graph (KG) to augment recommendations. Specifically, our approach develops a retrieval-augmented framework, termed K-RagRec, that facilitates the recommendation generation process by incorporating structure information from the external KG. Extensive experiments have been conducted to demonstrate the effectiveness of our proposed method.",
+    "is_abstract_only": true,
+    "doi": "https://doi.org/10.48550/arxiv.2501.02226",
+    "url": "http://arxiv.org/abs/2501.02226",
+    "venue": "arXiv (Cornell University)",
+    "citation_count": 1,
+    "concepts": [
+      {
+        "name": "Computer science",
+        "score": 0.5939784646034241,
+        "level": 0
+      },
+      {
+        "name": "Graph",
+        "score": 0.5774348378181458,
+        "level": 2
+      },
+      {
+        "name": "Information retrieval",
+        "score": 0.5359490513801575,
+        "level": 1
+      },
+      {
+        "name": "Knowledge graph",
+        "score": 0.5199940800666809,
+        "level": 2
+      },
+      {
+        "name": "Theoretical computer science",
+        "score": 0.19624042510986328,
+        "level": 1
+      }
+    ],
+    "is_demo_data": true,
+    "source_label": "Curated Benchmark Cache (Offline Fallback)"
+  },
+  {
+    "id": "W7166847319",
+    "title": "TagRAG: Tag-guided Hierarchical Knowledge Graph Retrieval-Augmented Generation",
+    "authors": [
+      "Wenbiao Tao",
+      "Xinyuan Li",
+      "Yunshi Lan",
+      "Weining Qian"
+    ],
+    "publication_year": 2026,
+    "abstract": "Retrieval-Augmented Generation enhances language models by retrieving external knowledge to support informed and grounded responses.However, traditional RAG methods rely on fragment-level retrieval, limiting their ability to address query-focused summarization queries.GraphRAG introduces a graphbased paradigm for global knowledge reasoning, yet suffers from inefficiencies in information extraction, costly resource consumption, and poor adaptability to incremental updates.To overcome these limitations, we propose TagRAG, a tag-guided hierarchical knowledge graph RAG framework designed for efficient global reasoning and scalable graph maintenance.TagRAG introduces two key components: (1) Tag Knowledge Graph Construction, which extracts object tags and their relationships from documents and organizes them into hierarchical domain tag chains for structured knowledge representation, and (2) Tag-Guided Retrieval-Augmented Generation, which retrieves domain-centric tag chains to localize and synthesize relevant knowledge during inference.This design significantly adapts to smaller language models, improves retrieval granularity, and supports efficient knowledge increment.Extensive experiments on Ultra-Domain datasets spanning Agriculture, Computer Science, Law, and cross-domain settings demonstrate that TagRAG achieves an average winning rate of 78.36% against baselines while maintaining about 14.6x construction and 1.9x retrieval efficiency compared with GraphRAG.... ...",
+    "is_abstract_only": true,
+    "doi": "https://doi.org/10.18653/v1/2026.findings-acl.321",
+    "url": "https://doi.org/10.18653/v1/2026.findings-acl.321",
+    "venue": "Peer-Reviewed Scientific Venue",
+    "citation_count": 1,
+    "concepts": [
+      {
+        "name": "Computer science",
+        "score": 0.6272000074386597,
+        "level": 0
+      },
+      {
+        "name": "Graph",
+        "score": 0.44449999928474426,
+        "level": 2
+      },
+      {
+        "name": "Artificial intelligence",
+        "score": 0.43849998712539673,
+        "level": 1
+      },
+      {
+        "name": "Knowledge graph",
+        "score": 0.39719998836517334,
+        "level": 2
+      },
+      {
+        "name": "Theoretical computer science",
+        "score": 0.3578999936580658,
+        "level": 1
+      },
+      {
+        "name": "Knowledge representation and reasoning",
+        "score": 0.35019999742507935,
+        "level": 2
+      }
+    ],
+    "is_demo_data": true,
+    "source_label": "Curated Benchmark Cache (Offline Fallback)"
+  },
+  {
+    "id": "W7212705727",
+    "title": "Ontology-aware knowledge graph retrieval-augmented generation for clinical decision support",
+    "authors": [
+      "Deepak Panneerselvam",
+      "E. Sasikala"
+    ],
+    "publication_year": 2026,
+    "abstract": "Effectively retrieving and interpreting the vast, diverse, and largely unstructured data contained within electronic health records (EHRs) present significant challenges for clinical decision support systems. Large language models (LLMs), when applied to complex healthcare datasets, frequently exhibit hallucinations, limited explainability, and inadequate semantic grounding. To overcome these drawbacks, an ontology-aware knowledge-graph-enhanced retrieval-augmented generation (RAG) architecture based on the MIMIC-IV clinical dataset is proposed in this paper. Structured EHR tables, such as patient demographics, hospital admissions, laboratory events, and medication records, can be integrated in a semantically principled manner using the proposed framework’s healthcare ontology, which explicitly encodes fundamental clinical concepts and their relationships. Neo4j’s Neosemantics (n10s) plugin was used to implement the ontology-aware knowledge graph, which facilitates interpretable clinical reasoning, improved data consistency, and expressive Cypher-based querying. Ontological constraints ensure that only clinically valid entities and relationships are considered during query execution, thereby significantly improving retrieval precision. A hybrid RAG pipeline that combines structured graph-based retrieval with vector-based semantic search was also integrated with the knowledge graph, supplying context-aware LLMs with precise clinical evidence. Experimental evaluation on the MIMIC-IV dataset demonstrated that the proposed hybrid framework achieved the highest area under the receiver operating characteristic curve (0.88), outperforming the tabular EHR baseline (0.71), vector-only RAG (0.81), and knowledge-graph-only retrieval (0.81). The proposed hybrid KG-RAG framework demonstrates strong potential for clinical decision support, achieving superior discriminative performance over the evaluated baseline retrieval approaches on MIMIC-IV.",
+    "is_abstract_only": true,
+    "doi": "https://doi.org/10.36922/aih026210049",
+    "url": "https://doi.org/10.36922/aih026210049",
+    "venue": "Artificial Intelligence in Health",
+    "citation_count": 0,
+    "concepts": [
+      {
+        "name": "Computer science",
+        "score": 0.7347999811172485,
+        "level": 0
+      },
+      {
+        "name": "Clinical decision support system",
+        "score": 0.656499981880188,
+        "level": 3
+      },
+      {
+        "name": "Discriminative model",
+        "score": 0.60589998960495,
+        "level": 2
+      },
+      {
+        "name": "Pipeline (software)",
+        "score": 0.5347999930381775,
+        "level": 2
+      },
+      {
+        "name": "Baseline (sea)",
+        "score": 0.5126000046730042,
+        "level": 2
+      },
+      {
+        "name": "Information retrieval",
+        "score": 0.4684000015258789,
+        "level": 1
+      }
+    ],
+    "is_demo_data": true,
+    "source_label": "Curated Benchmark Cache (Offline Fallback)"
+  },
+  {
+    "id": "W7135071061",
+    "title": "Neuromorphic Computing: Spiking Neural Networks For Edge AI",
+    "authors": [
+      "Mini T. V"
+    ],
+    "publication_year": 2026,
+    "abstract": "Neuromorphic computing represents a paradigm shift in artificial intelligence by mimicking biological neural networks through spiking neural networks (SNNs). This paper explores neuromorphic computing architectures for energy-efficient AI inference at the edge. We analyze key neuromorphic hardware platforms including Intel Loihi 2, IBM TrueNorth, and BrainScaleS, examining their architectural innovations, spike-timing-dependent plasticity (STDP) learning mechanisms, and event-driven computation models. Performance evaluations demonstrate that SNNs achieve 100-1000× energy efficiency improvements compared to conventional deep neural networks for edge inference tasks. We present implementation strategies for deploying SNNs on resource-constrained edge devices, addressing challenges in spike encoding, temporal dynamics, and neuromorphic algorithm design. Our analysis reveals that neuromorphic computing offers a compelling solution for ultra-low-power AI applications in IoT, robotics, and embedded systems.",
+    "is_abstract_only": true,
+    "doi": "https://doi.org/10.5281/zenodo.18977648",
+    "url": "https://doi.org/10.5281/zenodo.18977648",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "citation_count": 0,
+    "concepts": [
+      {
+        "name": "Neuromorphic engineering",
+        "score": 0.9919000267982483,
+        "level": 3
+      },
+      {
+        "name": "Spiking neural network",
+        "score": 0.8783000111579895,
+        "level": 3
+      },
+      {
+        "name": "Computer science",
+        "score": 0.7752000093460083,
+        "level": 0
+      },
+      {
+        "name": "Inference",
+        "score": 0.6672999858856201,
+        "level": 2
+      },
+      {
+        "name": "Artificial neural network",
+        "score": 0.6133000254631042,
+        "level": 2
+      },
+      {
+        "name": "Artificial intelligence",
+        "score": 0.6067000031471252,
+        "level": 1
+      }
+    ],
+    "is_demo_data": true,
+    "source_label": "Curated Benchmark Cache (Offline Fallback)"
+  },
+  {
+    "id": "W4396660242",
+    "title": "Neuromorphic computing spiking neural network edge detection model for content based image retrieval",
+    "authors": [
+      "Ambuj",
+      "Rajendra Machavaram"
+    ],
+    "publication_year": 2024,
+    "abstract": "In contemporary times, content-based image retrieval (CBIR) techniques have gained widespread acceptance as a means for end-users to discern and extract specific image content from vast repositories. However, it is noteworthy that a substantial majority of CBIR studies continue to rely on linear methodologies such as gradient-based and derivative-based edge detection techniques. This research explores the integration of bioinspired Spiking Neural Network (SNN) based edge detection within CBIR. We introduce an innovative, computationally efficient SNN-based approach designed explicitly for CBIR applications, outperforming existing SNN models by reducing computational overhead by 2.5 times. The proposed SNN-based edge detection approach is seamlessly incorporated into three distinct CBIR techniques, each employing conventional edge detection methodologies including Sobel, Canny, and image derivatives. Rigorous experimentation and evaluations are carried out utilizing the Corel-10k dataset and crop weed dataset, a widely recognized and frequently adopted benchmark dataset in the realm of image analysis. Importantly, our findings underscore the enhanced performance of CBIR methodologies integrating the proposed SNN-based edge detection approach, with an average increase in mean precision values exceeding 3%. This study conclusively demonstrated the utility of our proposed methodology in optimizing feature extraction, thereby establishing its pivotal role in advancing edge centric CBIR approaches.",
+    "is_abstract_only": true,
+    "doi": "https://doi.org/10.1080/0954898x.2024.2348018",
+    "url": "https://doi.org/10.1080/0954898x.2024.2348018",
+    "venue": "Network Computation in Neural Systems",
+    "citation_count": 6,
+    "concepts": [
+      {
+        "name": "Computer science",
+        "score": 0.809938907623291,
+        "level": 0
+      },
+      {
+        "name": "Content-based image retrieval",
+        "score": 0.6643093824386597,
+        "level": 4
+      },
+      {
+        "name": "Benchmark (surveying)",
+        "score": 0.5742154717445374,
+        "level": 2
+      },
+      {
+        "name": "Neuromorphic engineering",
+        "score": 0.572344183921814,
+        "level": 3
+      },
+      {
+        "name": "Artificial intelligence",
+        "score": 0.5687086582183838,
+        "level": 1
+      },
+      {
+        "name": "Image retrieval",
+        "score": 0.5160719752311707,
+        "level": 3
+      }
+    ],
+    "is_demo_data": true,
+    "source_label": "Curated Benchmark Cache (Offline Fallback)"
+  },
+  {
+    "id": "W4309618925",
+    "title": "Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware",
+    "authors": [
+      "Nitin Rathi",
+      "Indranil Chakraborty",
+      "Adarsh Kumar Kosta",
+      "Abhronil Sengupta",
+      "Aayush Ankit",
+      "Priyadarshini Panda",
+      "Kaushik Roy"
+    ],
+    "publication_year": 2022,
+    "abstract": "Neuromorphic Computing, a concept pioneered in the late 1980s, is receiving a lot of attention lately due to its promise of reducing the computational energy, latency, as well as learning complexity in artificial neural networks. Taking inspiration from neuroscience, this interdisciplinary field performs a multi-stack optimization across devices, circuits, and algorithms by providing an end-to-end approach to achieving brain-like efficiency in machine intelligence. On one side, neuromorphic computing introduces a new algorithmic paradigm, known as Spiking Neural Networks (SNNs), which is a significant shift from standard deep learning and transmits information as spikes (“1” or “0”) rather than analog values. This has opened up novel algorithmic research directions to formulate methods to represent data in spike-trains, develop neuron models that can process information over time, design learning algorithms for event-driven dynamical systems, and engineer network architectures amenable to sparse, asynchronous, event-driven computing to achieve lower power consumption. On the other side, a parallel research thrust focuses on development of efficient computing platforms for new algorithms. Standard accelerators that are amenable to deep learning workloads are not particularly suitable to handle processing across multiple timesteps efficiently. To that effect, researchers have designed neuromorphic hardware that rely on event-driven sparse computations as well as efficient matrix operations. While most large-scale neuromorphic systems have been explored based on CMOS technology, recently, Non-Volatile Memory (NVM) technologies show promise toward implementing bio-mimetic functionalities on single devices. In this article, we outline several strides that neuromorphic computing based on spiking neural networks (SNNs) has taken over the recent past, and we present our outlook on the challenges that this field needs to overcome to make the bio-plausibility route a successful one.",
+    "is_abstract_only": true,
+    "doi": "https://doi.org/10.1145/3571155",
+    "url": "https://doi.org/10.1145/3571155",
+    "venue": "ACM Computing Surveys",
+    "citation_count": 267,
+    "concepts": [
+      {
+        "name": "Neuromorphic engineering",
+        "score": 0.9555046558380127,
+        "level": 3
+      },
+      {
+        "name": "Computer science",
+        "score": 0.8386030793190002,
+        "level": 0
+      },
+      {
+        "name": "Spiking neural network",
+        "score": 0.7717129588127136,
+        "level": 3
+      },
+      {
+        "name": "Artificial neural network",
+        "score": 0.5397802591323853,
+        "level": 2
+      },
+      {
+        "name": "Spike (software development)",
+        "score": 0.4758172631263733,
+        "level": 2
+      },
+      {
+        "name": "Artificial intelligence",
+        "score": 0.4679770767688751,
+        "level": 1
+      }
+    ],
+    "is_demo_data": true,
+    "source_label": "Curated Benchmark Cache (Offline Fallback)"
+  },
+  {
+    "id": "W2885510266",
+    "title": "A Survey of Neuromorphic Computing Based on Spiking Neural Networks",
+    "authors": [
+      "Ming Zhang",
+      "Zonghua Gu",
+      "Gang Pan"
+    ],
+    "publication_year": 2018,
+    "abstract": "Neuromorphic computing aims to build digital or analog computer systems that emulate or simulate the biological brain, in order to achieve high performance and low power consumption for intelligent information processing applications. This article reviews on neuromorphic computing based on Spiking neural networks (SNNs), including its history of development, common neuron models, major research projects, neuromorphic sensors, and applications in brain-computer Interfaces.",
+    "is_abstract_only": true,
+    "doi": "https://doi.org/10.1049/cje.2018.05.006",
+    "url": "https://doi.org/10.1049/cje.2018.05.006",
+    "venue": "Chinese Journal of Electronics",
+    "citation_count": 32,
+    "concepts": [
+      {
+        "name": "Neuromorphic engineering",
+        "score": 0.9902024865150452,
+        "level": 3
+      },
+      {
+        "name": "Spiking neural network",
+        "score": 0.850888729095459,
+        "level": 3
+      },
+      {
+        "name": "Computer science",
+        "score": 0.751624345779419,
+        "level": 0
+      },
+      {
+        "name": "Power consumption",
+        "score": 0.5929932594299316,
+        "level": 3
+      },
+      {
+        "name": "Computer architecture",
+        "score": 0.5672459006309509,
+        "level": 1
+      },
+      {
+        "name": "Artificial neural network",
+        "score": 0.5434892177581787,
+        "level": 2
+      }
+    ],
+    "is_demo_data": true,
+    "source_label": "Curated Benchmark Cache (Offline Fallback)"
+  },
+  {
+    "id": "W4282593506",
+    "title": "Study of Spiking Neural Network Architecture for Neuromorphic Computing",
+    "authors": [
+      "Rahul Das",
+      "Chiranjit Biswas",
+      "Swanirbhar Majumder"
+    ],
+    "publication_year": 2022,
+    "abstract": "Deep learning's progress has resulted in a multi-layered character in a variety of applications in this field. Artificial Neural Networks are becoming the old procedure in the wide region of computing, using fifty-year-old principal concepts and models. Scientists are now presenting 3rd generation intelligent models in this current computer era. The brain like a big computer, routes information that it receives from the senses and body, and sends communications back to the body. But the brain can do much more than a machine can: humans think and experience reactions with their brain, and are the root of human intelligence. The 3rd generation Spiking Neural Network bridges the gap between deep learning, machine learning, and neuroscience in a biological approach, allowing neuroscience and machine learning to work together to achieve high-level computing efficiency using the neuromorphic computing. Spiking Neural Networks promise to make use of spikes, which are discrete functions that occur at predictable emphases rather than continuous values so that they are hardware implementable as well.",
+    "is_abstract_only": true,
+    "doi": "https://doi.org/10.1109/csnt54456.2022.9787590",
+    "url": "https://doi.org/10.1109/csnt54456.2022.9787590",
+    "venue": "IEEE International Conference on Communication Systems and Network Technologies (CSNT)",
+    "citation_count": 5,
+    "concepts": [
+      {
+        "name": "Neuromorphic engineering",
+        "score": 0.9251476526260376,
+        "level": 3
+      },
+      {
+        "name": "Computer science",
+        "score": 0.7460916638374329,
+        "level": 0
+      },
+      {
+        "name": "Artificial intelligence",
+        "score": 0.6728075742721558,
+        "level": 1
+      },
+      {
+        "name": "Artificial neural network",
+        "score": 0.63948655128479,
+        "level": 2
+      },
+      {
+        "name": "Spiking neural network",
+        "score": 0.6263585686683655,
+        "level": 3
+      },
+      {
+        "name": "Deep learning",
+        "score": 0.609731137752533,
+        "level": 2
+      }
+    ],
+    "is_demo_data": true,
+    "source_label": "Curated Benchmark Cache (Offline Fallback)"
+  },
+  {
+    "id": "W3047109430",
+    "title": "Memristors—From In‐Memory Computing, Deep Learning Acceleration, and Spiking Neural Networks to the Future of Neuromorphic and Bio‐Inspired Computing",
+    "authors": [
+      "Adnan Mehonić",
+      "Abu Sebastian",
+      "Bipin Rajendran",
+      "Osvaldo Simeone",
+      "Eleni Vasilaki",
+      "Anthony Joseph Kenyon"
+    ],
+    "publication_year": 2020,
+    "abstract": "Machine learning, particularly in the form of deep learning (DL), has driven most of the recent fundamental developments in artificial intelligence (AI). DL is based on computational models that are, to a certain extent, bio‐inspired, as they rely on networks of connected simple computing units operating in parallel. The success of DL is supported by three factors: availability of vast amounts of data, continuous growth in computing power, and algorithmic innovations. The approaching demise of Moore's law, and the consequent expected modest improvements in computing power that can be achieved by scaling, raises the question of whether the progress will be slowed or halted due to hardware limitations. This article reviews the case for a novel beyond‐complementary metal–oxide–semiconductor (CMOS) technology—memristors—as a potential solution for the implementation of power‐efficient in‐memory computing, DL accelerators, and spiking neural networks. Central themes are the reliance on non‐von‐Neumann computing architectures and the need for developing tailored learning and inference algorithms. To argue that lessons from biology can be useful in providing directions for further progress in AI, an example‐based reservoir computing is briefly discussed. At the end, speculation is given on the “big picture” view of future neuromorphic and brain‐inspired computing systems.",
+    "is_abstract_only": true,
+    "doi": "https://doi.org/10.1002/aisy.202000085",
+    "url": "https://doi.org/10.1002/aisy.202000085",
+    "venue": "Advanced Intelligent Systems",
+    "citation_count": 331,
+    "concepts": [
+      {
+        "name": "Neuromorphic engineering",
+        "score": 0.9051095247268677,
+        "level": 3
+      },
+      {
+        "name": "Memristor",
+        "score": 0.8694071769714355,
+        "level": 2
+      },
+      {
+        "name": "Unconventional computing",
+        "score": 0.7470749616622925,
+        "level": 2
+      },
+      {
+        "name": "Von Neumann architecture",
+        "score": 0.7252023816108704,
+        "level": 2
+      },
+      {
+        "name": "Computer science",
+        "score": 0.6736547946929932,
+        "level": 0
+      },
+      {
+        "name": "Artificial intelligence",
+        "score": 0.5896939635276794,
+        "level": 1
+      }
+    ],
+    "is_demo_data": true,
+    "source_label": "Curated Benchmark Cache (Offline Fallback)"
+  },
+  {
+    "id": "W4414290389",
+    "title": "Graph Neural Networks in Modern AI-Aided Drug Discovery",
+    "authors": [
+      "Odin Zhang",
+      "Haitao Lin",
+      "Xujun Zhang",
+      "Xiaorui Wang",
+      "Zhenxing Wu",
+      "Qing Ye",
+      "Weibo Zhao",
+      "Jike Wang",
+      "Kejun Ying",
+      "Yu Kang",
+      "Chang‐Yu Hsieh",
+      "Tingjun Hou"
+    ],
+    "publication_year": 2025,
+    "abstract": "Graph neural networks (GNNs), as topology/structure-aware models within deep learning, have emerged as powerful tools for AI-aided drug discovery (AIDD). By directly operating on molecular graphs, GNNs offer an intuitive and expressive framework for learning the complex topological and geometric features of drug-like molecules, cementing their role in modern molecular modeling. This review provides a comprehensive overview of the methodological foundations and representative applications of GNNs in drug discovery, spanning tasks such as molecular property prediction, virtual screening, molecular generation, biomedical knowledge graph construction, and synthesis planning. Particular attention is given to recent methodological advances, including geometric GNNs, interpretable models, uncertainty quantification, scalable graph architectures, and graph generative frameworks. We also discuss how these models integrate with modern deep learning approaches, such as self-supervised learning, multitask learning, meta-learning and pretraining. Throughout this review, we highlight the practical challenges and methodological bottlenecks encountered when applying GNNs to real-world drug discovery pipelines, and conclude with a discussion on future directions.",
+    "is_abstract_only": true,
+    "doi": "https://doi.org/10.1021/acs.chemrev.5c00461",
+    "url": "https://doi.org/10.1021/acs.chemrev.5c00461",
+    "venue": "Chemical Reviews",
+    "citation_count": 88,
+    "concepts": [
+      {
+        "name": "Computer science",
+        "score": 0.6593999862670898,
+        "level": 0
+      },
+      {
+        "name": "Drug discovery",
+        "score": 0.6323999762535095,
+        "level": 2
+      },
+      {
+        "name": "Generative grammar",
+        "score": 0.5803999900817871,
+        "level": 2
+      },
+      {
+        "name": "Scalability",
+        "score": 0.5755000114440918,
+        "level": 2
+      },
+      {
+        "name": "Graph",
+        "score": 0.541100025177002,
+        "level": 2
+      },
+      {
+        "name": "Artificial intelligence",
+        "score": 0.4984999895095825,
+        "level": 1
+      }
+    ],
+    "is_demo_data": true,
+    "source_label": "Curated Benchmark Cache (Offline Fallback)"
+  },
+  {
+    "id": "W4415320025",
+    "title": "Graph neural networks driven acceleration in drug discovery",
+    "authors": [
+      "Rui Wang",
+      "Chunlin Zhuang"
+    ],
+    "publication_year": 2025,
+    "abstract": "Graph neural networks (GNNs) are revolutionizing drug design processes. Over the past five years, GNNs have emerged as transformative tools by accurately modeling molecular structures and interactions with binding targets. Breakthroughs in predicting molecular properties, drug repurposing, toxicity assessment, and interaction analysis, along with generative GNNs enhancing virtual screening and novel molecule design, have significantly sped up drug discovery. These GNN-driven innovations improve predictive accuracy, cut development costs, and reduce late-stage failures. This review focuses on the interdisciplinary integration of GNNs throughout the discovery process, including lead discovery and optimization, synthetic route design, drug–target interaction prediction, and molecular property profiling, while critically evaluating the challenges in translational medicine. GNNs are revolutionizing drug design by accurately modeling molecular structures and interactions. They enhance property prediction, drug repurposing, toxicity assessment, and novel molecule design, accelerating discovery while reducing costs and failures.",
+    "is_abstract_only": true,
+    "doi": "https://doi.org/10.1016/j.apsb.2025.10.011",
+    "url": "https://doi.org/10.1016/j.apsb.2025.10.011",
+    "venue": "Acta Pharmaceutica Sinica B",
+    "citation_count": 27,
+    "concepts": [
+      {
+        "name": "Drug discovery",
+        "score": 0.7886999845504761,
+        "level": 2
+      },
+      {
+        "name": "Computer science",
+        "score": 0.685699999332428,
+        "level": 0
+      },
+      {
+        "name": "Generative grammar",
+        "score": 0.6644999980926514,
+        "level": 2
+      },
+      {
+        "name": "Virtual screening",
+        "score": 0.6244000196456909,
+        "level": 3
+      },
+      {
+        "name": "Machine learning",
+        "score": 0.5149000287055969,
+        "level": 1
+      },
+      {
+        "name": "Transformative learning",
+        "score": 0.4968999922275543,
+        "level": 2
+      }
+    ],
+    "is_demo_data": true,
+    "source_label": "Curated Benchmark Cache (Offline Fallback)"
+  },
+  {
+    "id": "W3120618935",
+    "title": "Advanced graph and sequence neural networks for molecular property prediction and drug discovery",
+    "authors": [
+      "Zhengyang Wang",
+      "Meng Liu",
+      "Youzhi Luo",
+      "Xu Zhao",
+      "Yaochen Xie",
+      "Limei Wang",
+      "Lei Cai",
+      "Qi Qi",
+      "Zhuoning Yuan",
+      "Tianbao Yang",
+      "Shuiwang Ji"
+    ],
+    "publication_year": 2022,
+    "abstract": "MOTIVATION: Properties of molecules are indicative of their functions and thus are useful in many applications. With the advances of deep-learning methods, computational approaches for predicting molecular properties are gaining increasing momentum. However, there lacks customized and advanced methods and comprehensive tools for this task currently. RESULTS: Here, we develop a suite of comprehensive machine-learning methods and tools spanning different computational models, molecular representations and loss functions for molecular property prediction and drug discovery. Specifically, we represent molecules as both graphs and sequences. Built on these representations, we develop novel deep models for learning from molecular graphs and sequences. In order to learn effectively from highly imbalanced datasets, we develop advanced loss functions that optimize areas under precision-recall curves (PRCs) and receiver operating characteristic (ROC) curves. Altogether, our work not only serves as a comprehensive tool, but also contributes toward developing novel and advanced graph and sequence-learning methodologies. Results on both online and offline antibiotics discovery and molecular property prediction tasks show that our methods achieve consistent improvements over prior methods. In particular, our methods achieve #1 ranking in terms of both ROC-AUC (area under curve) and PRC-AUC on the AI Cures open challenge for drug discovery related to COVID-19. AVAILABILITY AND IMPLEMENTATION: Our source code is released as part of the MoleculeX library (https://github.com/divelab/MoleculeX) under AdvProp. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+    "is_abstract_only": true,
+    "doi": "https://doi.org/10.1093/bioinformatics/btac112",
+    "url": "https://doi.org/10.1093/bioinformatics/btac112",
+    "venue": "Bioinformatics",
+    "citation_count": 122,
+    "concepts": [
+      {
+        "name": "Computer science",
+        "score": 0.7575690150260925,
+        "level": 0
+      },
+      {
+        "name": "Machine learning",
+        "score": 0.6993891596794128,
+        "level": 1
+      },
+      {
+        "name": "Drug discovery",
+        "score": 0.6144014596939087,
+        "level": 2
+      },
+      {
+        "name": "Artificial intelligence",
+        "score": 0.5778934359550476,
+        "level": 1
+      },
+      {
+        "name": "Source code",
+        "score": 0.549410879611969,
+        "level": 2
+      },
+      {
+        "name": "Property (philosophy)",
+        "score": 0.509589433670044,
+        "level": 2
+      }
+    ],
+    "is_demo_data": true,
+    "source_label": "Curated Benchmark Cache (Offline Fallback)"
+  },
+  {
+    "id": "W3137188301",
+    "title": "Graph Neural Networks for COVID-19 Drug Discovery",
+    "authors": [
+      "Mark Cheung",
+      "José M. F. Moura"
+    ],
+    "publication_year": 2020,
+    "abstract": "Deep learning has led to major advances in fields like natural language processing, computer vision, and other Euclidean data domains. Yet, many important fields have data defined on irregular domains, requiring graphs to be explicitly modeled. One such application is drug discovery. Recently, research has found that using graph neural network (GNN) models, given enough data, can perform better than using human-engineered fingerprints or descriptors in predicting molecular properties of potential antibiotics.We explore these state-of-the-art AI models on predicting desirable molecular properties for drugs that can inhibit SARS-CoV-2. We build upon the GNN models with ideas from recent breakthroughs in geometric deep learning, inspired by the topologies of the molecules. In this poster paper, we present an overview of the drug discovery framework, drug-target interaction framework, and GNNs. Preliminary results on two COVID-19 related datasets are encouraging, achieving a ROC-AUC of 0.72 for FDA-approved chemical library screened against SARS-CoV-2 in vitro.",
+    "is_abstract_only": true,
+    "doi": "https://doi.org/10.1109/bigdata50022.2020.9378164",
+    "url": "https://doi.org/10.1109/bigdata50022.2020.9378164",
+    "venue": "IEEE International Conference on Big Data (BigData)",
+    "citation_count": 24,
+    "concepts": [
+      {
+        "name": "Drug discovery",
+        "score": 0.6889944672584534,
+        "level": 2
+      },
+      {
+        "name": "Computer science",
+        "score": 0.6879768967628479,
+        "level": 0
+      },
+      {
+        "name": "Artificial intelligence",
+        "score": 0.5739510655403137,
+        "level": 1
+      },
+      {
+        "name": "Machine learning",
+        "score": 0.5571216344833374,
+        "level": 1
+      },
+      {
+        "name": "Deep learning",
+        "score": 0.5463179349899292,
+        "level": 2
+      },
+      {
+        "name": "Network topology",
+        "score": 0.5092126131057739,
+        "level": 2
+      }
+    ],
+    "is_demo_data": true,
+    "source_label": "Curated Benchmark Cache (Offline Fallback)"
+  },
+  {
+    "id": "W3116202926",
+    "title": "Could graph neural networks learn better molecular representation for drug discovery? A comparison study of descriptor-based and graph-based models",
+    "authors": [
+      "Dejun Jiang",
+      "Zhenxing Wu",
+      "Chang‐Yu Hsieh",
+      "Guangyong Chen",
+      "Ben Liao",
+      "Zhe Wang",
+      "Chao Shen",
+      "Dongsheng Cao",
+      "Jian Wu",
+      "Tingjun Hou"
+    ],
+    "publication_year": 2021,
+    "abstract": "Graph neural networks (GNN) has been considered as an attractive modelling method for molecular property prediction, and numerous studies have shown that GNN could yield more promising results than traditional descriptor-based methods. In this study, based on 11 public datasets covering various property endpoints, the predictive capacity and computational efficiency of the prediction models developed by eight machine learning (ML) algorithms, including four descriptor-based models (SVM, XGBoost, RF and DNN) and four graph-based models (GCN, GAT, MPNN and Attentive FP), were extensively tested and compared. The results demonstrate that on average the descriptor-based models outperform the graph-based models in terms of prediction accuracy and computational efficiency. SVM generally achieves the best predictions for the regression tasks. Both RF and XGBoost can achieve reliable predictions for the classification tasks, and some of the graph-based models, such as Attentive FP and GCN, can yield outstanding performance for a fraction of larger or multi-task datasets. In terms of computational cost, XGBoost and RF are the two most efficient algorithms and only need a few seconds to train a model even for a large dataset. The model interpretations by the SHAP method can effectively explore the established domain knowledge for the descriptor-based models. Finally, we explored use of these models for virtual screening (VS) towards HIV and demonstrated that different ML algorithms offer diverse VS profiles. All in all, we believe that the off-the-shelf descriptor-based models still can be directly employed to accurately predict various chemical endpoints with excellent computability and interpretability.",
+    "is_abstract_only": true,
+    "doi": "https://doi.org/10.1186/s13321-020-00479-8",
+    "url": "https://doi.org/10.1186/s13321-020-00479-8",
+    "venue": "Journal of Cheminformatics",
+    "citation_count": 659,
+    "concepts": [
+      {
+        "name": "Computer science",
+        "score": 0.753386914730072,
+        "level": 0
+      },
+      {
+        "name": "Machine learning",
+        "score": 0.6321561932563782,
+        "level": 1
+      },
+      {
+        "name": "Graph",
+        "score": 0.6196513175964355,
+        "level": 2
+      },
+      {
+        "name": "Support vector machine",
+        "score": 0.6103096604347229,
+        "level": 2
+      },
+      {
+        "name": "Artificial intelligence",
+        "score": 0.6092960238456726,
+        "level": 1
+      },
+      {
+        "name": "Property (philosophy)",
+        "score": 0.5161648392677307,
+        "level": 2
+      }
+    ],
+    "is_demo_data": true,
+    "source_label": "Curated Benchmark Cache (Offline Fallback)"
+  },
+  {
+    "id": "W4396806998",
+    "title": "Knowledge mapping of graph neural networks for drug discovery: a bibliometric and visualized analysis",
+    "authors": [
+      "Rufan Yao",
+      "Zhenhua Shen",
+      "Xinyi Xu",
+      "Guixia Ling",
+      "Rongwu Xiang",
+      "Tingyan Song",
+      "Fei Zhai",
+      "Yuxuan Zhai"
+    ],
+    "publication_year": 2024,
+    "abstract": "Introduction: In recent years, graph neural network has been extensively applied to drug discovery research. Although researchers have made significant progress in this field, there is less research on bibliometrics. The purpose of this study is to conduct a comprehensive bibliometric analysis of graph neural network applications in drug discovery in order to identify current research hotspots and trends, as well as serve as a reference for future research. Methods: Publications from 2017 to 2023 about the application of graph neural network in drug discovery were collected from the Web of Science Core Collection. Bibliometrix, VOSviewer, and Citespace were mainly used for bibliometric studies. Results and Discussion: In this paper, a total of 652 papers from 48 countries/regions were included. Research interest in this field is continuously increasing. China and the United States have a significant advantage in terms of funding, the number of publications, and collaborations with other institutions and countries. Although some cooperation networks have been formed in this field, extensive worldwide cooperation still needs to be strengthened. The results of the keyword analysis clarified that graph neural network has primarily been applied to drug-target interaction, drug repurposing, and drug-drug interaction, while graph convolutional neural network and its related optimization methods are currently the core algorithms in this field. Data availability and ethical supervision, balancing computing resources, and developing novel graph neural network models with better interpretability are the key technical issues currently faced. This paper analyzes the current state, hot spots, and trends of graph neural network applications in drug discovery through bibliometric approaches, as well as the current issues and challenges in this field. These findings provide researchers with valuable insights on the current status and future directions of this field.",
+    "is_abstract_only": true,
+    "doi": "https://doi.org/10.3389/fphar.2024.1393415",
+    "url": "https://doi.org/10.3389/fphar.2024.1393415",
+    "venue": "Frontiers in Pharmacology",
+    "citation_count": 32,
+    "concepts": [
+      {
+        "name": "Computer science",
+        "score": 0.676946759223938,
+        "level": 0
+      },
+      {
+        "name": "Data science",
+        "score": 0.6151866912841797,
+        "level": 1
+      },
+      {
+        "name": "Interpretability",
+        "score": 0.5957964062690735,
+        "level": 2
+      },
+      {
+        "name": "Bibliometrics",
+        "score": 0.5929504632949829,
+        "level": 2
+      },
+      {
+        "name": "Power graph analysis",
+        "score": 0.5655890703201294,
+        "level": 3
+      },
+      {
+        "name": "Graph",
+        "score": 0.49265700578689575,
+        "level": 2
+      }
+    ],
+    "is_demo_data": true,
+    "source_label": "Curated Benchmark Cache (Offline Fallback)"
+  }
+]
